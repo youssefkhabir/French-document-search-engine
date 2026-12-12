@@ -1,4 +1,5 @@
 # Moteur de recherche documentaire intelligent
+### realiser par : Youssef khabir, Badis BenSaid & Amine Guitouni  
 
 A French document search engine (TALN project): it finds relevant documents even when
 the query and the document use different words. It runs hybrid retrieval: BM25 on
